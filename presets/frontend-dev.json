@@ -1,0 +1,20 @@
+{
+  "id": "frontend-dev",
+  "name": "🌐 前端开发套装",
+  "description": "Node.js + Git + VS Code + Chrome + Postman，适合前端开发者",
+  "icon": "🌐",
+  "target_users": "前端开发者",
+  "estimated_time_minutes": 20,
+  "estimated_disk_gb": 3,
+  "packages": [
+      { "name": "nodejs", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "git", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "vscode", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "googlechrome", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "postman", "source": "chocolatey", "version": "latest", "required": false }
+  ],
+  "post_install_hints": [
+    "运行 'node --version && npm --version' 验证 Node.js 安装",
+    "运行 'git --version' 验证 Git 安装"
+  ]
+}

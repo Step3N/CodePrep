@@ -1,0 +1,107 @@
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F5F5F5;
+  --bg-sidebar: #F0F4F8;
+  --bg-card: #FFFFFF;
+  --text-primary: #1A1A1A;
+  --text-secondary: #666666;
+  --text-muted: #999999;
+  --accent: #2196F3;
+  --success: #4CAF50;
+  --error: #E53935;
+  --danger: #E53935;
+  --warning: #FF9800;
+  --border: #E0E0E0;
+  --shadow: rgba(0, 0, 0, 0.08);
+  --danger-bg: #FDE8E8;
+  --sidebar-width: 220px;
+  --header-height: 56px;
+  --font-sans: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'Cascadia Code', 'Consolas', monospace;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #1E1E2E;
+  --bg-secondary: #1A1A2A;
+  --bg-sidebar: #191A2A;
+  --bg-card: #252536;
+  --text-primary: #E0E0E0;
+  --text-secondary: #999999;
+  --text-muted: #777777;
+  --accent: #00BCD4;
+  --success: #4CAF50;
+  --error: #F44336;
+  --danger: #F44336;
+  --warning: #FF9800;
+  --border: #333344;
+  --danger-bg: #3D1F1F;
+  --shadow: rgba(0, 0, 0, 0.3);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #app {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.5;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-sans);
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+input, select, textarea {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}

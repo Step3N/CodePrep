@@ -1,0 +1,20 @@
+{
+  "id": "deep-learning",
+  "name": "🤖 深度学习环境",
+  "description": "Python + CUDA + cuDNN + PyTorch + VS Code + Jupyter，适合 AI 开发者",
+  "icon": "🤖",
+  "target_users": "AI 开发者",
+  "estimated_time_minutes": 45,
+  "estimated_disk_gb": 12,
+  "packages": [
+      { "name": "python", "source": "chocolatey", "version": "3.12", "required": false },
+    { "name": "cuda", "source": "chocolatey", "version": "12.1", "required": false },
+    { "name": "cudnn", "source": "chocolatey", "version": "8.9", "required": false },
+    { "name": "vscode", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "anaconda", "source": "chocolatey", "version": "latest", "required": false }
+  ],
+  "post_install_hints": [
+    "安装完成后运行 'pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121'",
+    "运行 'nvcc --version' 验证 CUDA 安装"
+  ]
+}

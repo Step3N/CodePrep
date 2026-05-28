@@ -1,0 +1,18 @@
+{
+  "id": "python-beginner",
+  "name": "🐍 Python 入门套装",
+  "description": "Python + VS Code + Git + pip 换源，适合 Python 初学者",
+  "icon": "🐍",
+  "target_users": "Python 初学者",
+  "estimated_time_minutes": 15,
+  "estimated_disk_gb": 2,
+  "packages": [
+      { "name": "python", "source": "chocolatey", "version": "3.12", "required": false },
+    { "name": "vscode", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "git", "source": "chocolatey", "version": "latest", "required": false }
+  ],
+  "post_install_hints": [
+    "打开终端运行 'python --version' 验证安装",
+    "运行 'pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple' 配置 pip 国内源"
+  ]
+}

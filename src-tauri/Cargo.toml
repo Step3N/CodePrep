@@ -1,0 +1,44 @@
+[package]
+name = "codeprep"
+version = "0.1.0"
+description = "CodePrep - 专为 Windows 开发者打造的程序员应用商店"
+authors = ["CodePrep Team"]
+license = "MIT"
+repository = ""
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "codeprep_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-shell = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-log = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+log = "0.4"
+tokio = { version = "1", features = ["full"] }
+rusqlite = { version = "0.31", features = ["bundled"] }
+r2d2 = "0.8"
+r2d2_sqlite = "0.24"
+reqwest = { version = "0.12", features = ["json"] }
+winreg = "0.52"
+sysinfo = "0.31"
+walkdir = "2"
+regex = "1"
+notify = "6"
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "1"
+uuid = { version = "1", features = ["v4"] }
+futures-util = "0.3"
+async-trait = "0.1"
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+dirs-next = "2.0"
+semver = "1.0"

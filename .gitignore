@@ -1,0 +1,40 @@
+# Rust
+target/
+*.rs.bk
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+.pnpm-store/
+
+# Build artifacts
+dist/
+src-tauri/target/release/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Temp
+temp/

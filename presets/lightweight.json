@@ -1,0 +1,16 @@
+{
+  "id": "lightweight",
+  "name": "🛠️ 极致轻量套装",
+  "description": "Git + VS Code + Python + 7-Zip，适合轻度使用者",
+  "icon": "🛠️",
+  "target_users": "轻度使用者",
+  "estimated_time_minutes": 15,
+  "estimated_disk_gb": 2,
+  "packages": [
+    { "name": "git", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "vscode", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "python", "source": "chocolatey", "version": "latest", "required": false },
+    { "name": "7zip", "source": "chocolatey", "version": "latest", "required": false }
+  ],
+  "post_install_hints": []
+}
